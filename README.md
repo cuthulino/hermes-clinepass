@@ -118,7 +118,7 @@ Registers `hermes_agent.plugins` entry point `clinepass = clinepass:register`.
 <details>
 <summary>Non-streaming / titles / compaction</summary>
 
-Cline’s gateway nests non-streaming completions under a `data` key unless the request carries the `X-Response-Format: openai` header (see [ClinePass docs](https://docs.cline.bot/getting-started/clinepass), “Using ClinePass outside of Cline”). The profile sets it via `default_headers`, so Hermes core applies it to every OpenAI client built for this provider — streaming and non-streaming alike, including the auxiliary clients used for titles, summaries, and compaction. No response patching involved.
+Cline’s gateway nests non-streaming completions under a `data` key unless the request carries the `X-Response-Format: openai` header (see [ClinePass docs](https://docs.cline.bot/getting-started/clinepass#using-clinepass-outside-of-cline), “Using ClinePass outside of Cline”). The profile sets it via `default_headers`, so Hermes core applies it to every OpenAI client built for this provider — streaming and non-streaming alike, including the auxiliary clients used for titles, summaries, and compaction. No response patching involved.
 
 Background:
 
