@@ -131,7 +131,7 @@ clinepass = ClinePassProfile(
     hostname="api.cline.bot",
     auth_type="api_key",
     supports_health_check=False,
-    default_aux_model="cline-pass/deepseek-v4-pro",
+    default_aux_model="cline-pass/deepseek-v4.1-flash-1017",
     default_headers={"X-Response-Format": "openai"},
     fallback_models=CURATED_MODELS,
 )

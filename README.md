@@ -63,7 +63,7 @@ Provider aliases: `clinepass`, `cline-pass`, `cline`.
 | MiniMax M3.1 Flash | `cline-pass/minimax-m3.1-flash` |
 | Qwen3.8 Max | `cline-pass/qwen3.8-max` |
 
-Default auxiliary model: `cline-pass/deepseek-v4-pro`.
+Default auxiliary model: `cline-pass/deepseek-v4.1-flash-1017` (flash tier — cheap short auxiliary calls; `deepseek-v4-flash` is retired).
 
 The gateway's generic model listing omits `cline-pass/*` IDs. The plugin reads the `clinePass` and `free` blocks from [Cline's live catalog](https://api.cline.bot/api/v1/ai/cline/recommended-models), matching [Cline's ClinePass picker](https://github.com/cline/cline/blob/8eee168b80127b0c94bad849323754b5864865e7/sdk/packages/llms/src/catalog/catalog-cline-recommended.ts). Free models keep their exact gateway IDs, including `stealth/*` and `cline-free/*`; the plugin does not add a `cline-pass/` prefix. New pass and free models appear without a plugin update when Cline advertises them in those blocks.
 
@@ -75,7 +75,7 @@ Usage-billing model ids (OpenRouter-style) work on the same host and key if you 
 
 ```bash
 hermes doctor
-hermes chat -q "Reply with exactly: PING" --provider clinepass -m cline-pass/deepseek-v4-pro
+hermes chat -q "Reply with exactly: PING" --provider clinepass -m cline-pass/deepseek-v4.1-flash-1017
 ```
 
 ## Other install methods

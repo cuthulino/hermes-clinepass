@@ -68,7 +68,7 @@ def test_catalog(profile):
     for dead in ("cline-pass/glm-5.2", "cline-pass/kimi-k2.7-code",
                  "cline-pass/kimi-k2.6", "cline-pass/deepseek-v4-flash"):
         assert dead not in models
-    assert profile.default_aux_model == "cline-pass/deepseek-v4-pro"
+    assert profile.default_aux_model == "cline-pass/deepseek-v4.1-flash-1017"
 
 
 def test_catalog_includes_newer_models(profile):
