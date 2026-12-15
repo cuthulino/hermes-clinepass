@@ -41,7 +41,6 @@ def test_identity(profile):
     assert profile.name == "clinepass"
     assert profile.base_url == "https://api.cline.bot/api/v1"
     assert profile.auth_type == "api_key"
-    assert "CLINEPASS_API_KEY" in profile.env_vars
     assert "CLINE_API_KEY" in profile.env_vars
     assert profile.display_name == "ClinePass"
     assert profile.supports_health_check is False

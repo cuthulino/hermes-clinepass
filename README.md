@@ -30,8 +30,7 @@ Create a key at [app.cline.bot](https://app.cline.bot) (Settings → API Keys). 
 
 ```bash
 # $HERMES_HOME/.env  (Windows: %LOCALAPPDATA%\hermes\.env)
-CLINEPASS_API_KEY=your_key_here
-# CLINE_API_KEY also works
+CLINE_API_KEY=your_key_here
 ```
 
 ### 3. Chat

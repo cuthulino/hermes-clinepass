@@ -120,7 +120,7 @@ class ClinePassProfile(ProviderProfile):
 clinepass = ClinePassProfile(
     name="clinepass",
     aliases=("cline-pass", "cline"),
-    env_vars=("CLINEPASS_API_KEY", "CLINE_API_KEY", "CLINE_BASE_URL"),
+    env_vars=("CLINE_API_KEY", "CLINE_BASE_URL"),
     display_name="ClinePass",
     description=(
         "ClinePass: curated open-weight coding models "
